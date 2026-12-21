@@ -31,6 +31,8 @@ Public library event listings show similar events exist (checked 16 November 202
 
 These are examples that the genre exists, not endorsements or affiliations.
 
+The argument this concept has to answer is set out in [AI entryism, and how to be anti-AI better](https://vanipy.com/kaji/ai-entryism/), a Kaji note written from a talk Irvan sent: a community that welcomes skepticism still has to decide what it will and will not host, and "no AI required" is a design answer to that, not a slogan. It is the reason the design bar above asks whether the gathering is worth attending for someone who wants nothing to do with AI.
+
 ## Adapting this concept
 
 If you run a version of this:
